@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Islam Essam | CV</title>
+<style>
+:root { --ink:#182c43; --muted:#52667a; --blue:#285e9b; --line:#dbe5ee; --paper:#fff; --bg:#f2f6fa; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:80px; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:1.65; }
+a { color:var(--blue); text-decoration:none; overflow-wrap:anywhere; }
+a:hover { text-decoration:underline; }
+a:focus-visible { outline:2px solid var(--blue); outline-offset:4px; }
+nav { position:sticky; top:0; z-index:100; background:var(--bg); border-bottom:1px solid var(--line); box-shadow:0 4px 12px #18354d0b; max-width:1020px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:20px 28px; }
+.brand { color:var(--ink); font-weight:bold; letter-spacing:.4px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:8px 20px; font-size:13px; }
+.cv { max-width:1020px; margin:0 auto 40px; background:var(--paper); border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:0 12px 36px #18354d0b; }
+header { text-align:center; padding:44px 30px 34px; background:linear-gradient(135deg,#f7faff,#eaf2fa); border-bottom:1px solid var(--line); }
+.eyebrow { color:var(--blue); text-transform:uppercase; letter-spacing:2px; font-size:11px; font-weight:bold; margin:0 0 9px; }
+h1 { font-family:Georgia,'Times New Roman',serif; font-size:clamp(34px,6vw,52px); line-height:1.12; margin:0 0 10px; color:#173450; }
+.subtitle { color:var(--muted); font-size:16px; margin:0 0 20px; }
+.contact { display:flex; justify-content:center; flex-wrap:wrap; gap:8px 18px; font-size:13px; }
+.contact span { color:var(--muted); }
+main { padding:32px 48px 18px; }
+section { margin:0 0 30px; scroll-margin-top:10px; }
+h2 { font-family:Georgia,'Times New Roman',serif; font-size:24px; font-weight:normal; margin:0 0 14px; padding-bottom:7px; border-bottom:1px solid #b5cce2; color:#214f82; }
+h3 { font-size:16px; line-height:1.4; margin:0; color:var(--ink); }
+p { margin:5px 0; }
+.meta,.date { color:var(--muted); }
+.entry { margin:0 0 18px; }
+.entry-head { display:flex; justify-content:space-between; gap:6px 20px; align-items:baseline; }
+.date { font-size:13px; white-space:nowrap; }
+.gpa { display:inline-block; margin-top:6px; font-weight:bold; color:var(--blue); }
+ul { margin:7px 0; padding-left:20px; }
+li { margin:4px 0; }
+li::marker { color:#5282b1; }
+.project-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.project { border:1px solid var(--line); border-top:3px solid #5486b4; border-radius:7px; padding:17px; background:#f9fbfd; }
+.project h3 .meta { display:block; font-size:12px; font-weight:normal; margin-top:5px; }
+.project ul { padding-left:16px; font-size:14px; }
+.training { margin-bottom:12px; padding:13px 16px; background:#f7faff; border:1px solid var(--line); border-radius:7px; }
+.training h3 { margin-bottom:5px; }
+.path { display:flex; justify-content:space-between; align-items:baseline; gap:8px; padding:6px 0; }
+.path+.path { border-top:1px solid var(--line); }
+.status { font-size:12px; color:#51667b; white-space:nowrap; }
+.completed { color:#286650; font-weight:bold; }
+.progress { color:#285e9b; font-weight:bold; }
+.subheading { margin:12px 0 8px; }
+.skill-grid { list-style:none; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.skill-grid li { margin:0; padding:12px 14px; border:1px solid var(--line); border-radius:7px; }
+.skill-grid strong { display:block; color:var(--blue); margin-bottom:4px; }
+.tags { display:flex; flex-wrap:wrap; gap:7px; }
+.tags span { background:#eef4fb; color:#284b70; padding:5px 10px; border:1px solid #dbe7f3; border-radius:4px; font-size:13px; }
+.languages { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.language strong { display:block; }
+footer { padding:15px 25px; text-align:center; border-top:1px solid var(--line); background:#f8fafc; color:var(--muted); font-size:12px; }
+@media(max-width:740px) { html { scroll-padding-top:100px; } .nav-links { width:100%; flex-wrap:nowrap; overflow-x:auto; white-space:nowrap; padding-bottom:5px; } nav { padding:14px 18px; align-items:flex-start; flex-direction:column; gap:8px; } .cv { margin:0 10px 20px; } main { padding:24px 20px 8px; } header { padding:32px 18px 25px; } .project-grid,.skill-grid { grid-template-columns:1fr; } .entry-head { flex-wrap:wrap; gap:2px 10px; } .path { flex-wrap:wrap; } .languages { grid-template-columns:1fr; } }
+@media print { html { scroll-padding-top:0; } @page { size:A4; margin:13mm; } body { background:white; font-size:10pt; line-height:1.35; } nav,footer { display:none; } .cv { margin:0; border:0; box-shadow:none; max-width:none; overflow:visible; } header { background:white; padding:10px 0; } h1 { font-size:28pt; } main { padding:12px 0; } section { margin-bottom:15px; } h2 { font-size:15pt; margin-bottom:8px; break-after:avoid; } .entry,.project,.training,.skill-grid li { break-inside:avoid; } .project-grid { grid-template-columns:1fr; gap:6px; } .project { padding:8px; } .skill-grid { gap:6px; } }
+</style>
+</head>
+<body><nav aria-label="Main navigation"><a class="brand" href="#top">ISLAM ESSAM</a><div class="nav-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#training">Training</a><a href="#certifications">Certifications</a></div></nav>
+<div class="cv">
+<!-- Personal details and contact links -->
+<header id="top">
+<p class="eyebrow">CV</p><h1>Islam Essam</h1><p class="subtitle">Cybersecurity Student · Offensive Security &amp; Penetration Testing</p>
+<div class="contact"><a href="https://www.linkedin.com/in/islam-essam-08b104329/">LinkedIn: Islam Essam</a>
+<a href="mailto:islamessam103@gmail.com">islamessam103@gmail.com</a>
+<a href="tel:+201026871066">+20 102 687 1066</a>
+<span>Cairo, Egypt</span>
+</div>
+</header>
+<!-- Main CV content -->
+<main>
+<section id="about">
+<h2>Summary</h2>
+<p>Cybersecurity-focused Computer Science student with hands-on experience in <strong>Offensive Security</strong> and <strong>Penetration Testing</strong>. Completed multiple structured learning paths on <strong>TryHackMe</strong>, <strong>Hack The Box</strong>, and <strong>PortSwigger Academy</strong>, gaining deep expertise in network enumeration and web vulnerability exploitation. Proficient in security automation and vulnerability assessment, with a continuous focus on advancing expertise in <strong>Penetration Testing</strong> and advanced offensive tactics.</p>
+</section>
+<section id="education">
+<h2>Education</h2>
+<div class="entry"><div class="entry-head"><h3>B.Sc. in Computer Science and Artificial Intelligence (Level 4)</h3><span class="date">Expected 2027</span></div>
+<p class="meta">The Egyptian Russian University (ERU), Badr City, Egypt</p>
+<span class="gpa">GPA: 3.52</span>
+</div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<article class="entry">
+<div class="entry-head"><h3>Co-Founder &amp; Vice President of Operations</h3><span class="date">Jan 2026 – Present</span></div>
+<ul>
+<li>Co-founded the Cybersecurity Club at ERU and contributed to establishing its operational structure and internal governance.</li>
+<li>Oversee day-to-day operations of the club, ensuring smooth coordination between leadership, technical teams, and members.</li>
+<li>Manage planning and execution of cybersecurity workshops, technical sessions, and awareness events.</li>
+<li>Coordinate between security tracks such as Web and Network Security, while monitoring the technical progress of members.</li>
+<li>Mentored and supported fellow students by teaching practical cybersecurity fundamentals and helping them build useful technical skills.</li>
+<li>Led the first learning phase focused on Linux fundamentals, ensuring members progressed effectively through hands-on practice.</li>
+<li>Contribute to designing a phased learning roadmap, starting with Linux and continuing toward more advanced cybersecurity tracks.</li>
+<li>Contribute to building a structured learning environment aligned with real-world security practices.</li>
+</ul>
+</article>
+<article class="entry">
+<div class="entry-head"><h3>Network Security Trainee</h3><span class="date">2025</span></div>
+<p class="meta">National Telecommunication Institute (NTI)</p>
+<ul>
+<li>Completed intensive training in Network Security fundamentals including secure network design and threat mitigation.</li>
+<li>Gained hands-on experience with network monitoring, vulnerability assessment, and traffic analysis.</li>
+<li>Practiced using security tools and techniques to identify network vulnerabilities and improve infrastructure security.</li>
+</ul>
+</article>
+</section>
+<section id="certifications">
+<h2>Certifications</h2>
+<ul><li><strong>AWS Academy Graduate - Cloud Foundations</strong> – Amazon Web Services</li><li><strong>CNSP – Certified Network Security Practitioner</strong> – The SecOps Group</li><li><strong>Network Technician</strong> – Cisco Networking Academy</li></ul></section><section id="training">
+<h2>Training &amp; Learning Paths</h2>
+<div class="training">
+<h3>Hack The Box Academy</h3>
+<div class="path">Web Penetration Tester Path (CWES) <span class="status">Course Work</span></div>
+<div class="path">Penetration Tester Path (CPTS) <span class="status">Course Work</span></div>
+<div class="path">AI Red Teamer Path <span class="status progress">In Progress</span></div>
+</div>
+<div class="training">
+<h3>TryHackMe</h3>
+<div class="path">Pre Security <span class="status completed">Completed</span></div>
+<div class="path">Cyber Security 101 <span class="status completed">Completed</span></div>
+<div class="path">Jr. Penetration Tester <span class="status">Course Work</span></div>
+</div>
+</section><section id="projects">
+<h2>Projects &amp; Labs</h2>
+
+
+
+<div class="project-grid"><article class="project">
+<h3>Network Reconnaissance Lab<span class="meta">Nmap, Wireshark</span></h3>
+<ul><li>Performed full network enumeration and traffic inspection to identify open ports and service vulnerabilities.</li></ul></article><article class="project">
+<h3>Job Interview Booking System<span class="meta">Java, SQL</span></h3>
+<ul><li>Designed a database-driven system for interview management focusing on data integrity and system analysis.</li></ul></article><article class="project">
+<h3>Hack The Box Machines<span class="meta">Practical Penetration Testing</span></h3>
+<ul><li>Solved several Hack The Box machines including Imagery, Expressway, and Monitors Four, applying real-world penetration testing techniques such as enumeration, vulnerability exploitation, and privilege escalation.</li></ul></article></div></section><section id="skills">
+<h2>Skills</h2><h3 class="subheading">Technical Skills</h3><ul class="skill-grid"><li><strong>Penetration Testing:</strong> Web App Testing (OWASP Top 10), Network Pentesting, Enumeration, Exploitation, Post-Exploitation</li><li><strong>Security Tools:</strong> Nmap, Burp Suite, Metasploit, Wireshark, Nessus, Acunetix, SQLmap, FFUF, Gobuster, Hydra, Medusa</li><li><strong>Cloud &amp; Security Concepts:</strong> AWS Fundamentals, IAM, Shared Responsibility Model, Basic Cloud Security Practices</li><li><strong>Networking &amp; Systems:</strong> TCP/IP, Firewalls, Active Directory, Linux Administration (Bash), Windows Hardening</li><li><strong>Automation &amp; Scripting:</strong> Python (Security Automation), Bash, Basic Git Usage</li><li><strong>Cryptography:</strong> Cryptography Fundamentals — AES, Hash Functions (SHA-2), Encoding Techniques</li><li><strong>Programming:</strong> C++, Java, SQL</li></ul>
+<h3 class="subheading">Soft Skills</h3><div class="tags"><span>Critical Thinking</span><span>Problem Solving</span><span>Fast Learning</span><span>Team Collaboration</span><span>Technical Writing</span><span>Leadership</span></div></section><section id="languages">
+<h2>Languages</h2>
+<div class="languages"><div class="language"><strong>Arabic</strong>Native</div><div class="language"><strong>English</strong>Professional Working Proficiency (B1)</div></div></section></main>
+<!-- Supporting qualifications and skills -->
+<footer>Islam Essam · CV   |   <a href="#top">Back to top</a></footer></div>
+</body>
+</html>
